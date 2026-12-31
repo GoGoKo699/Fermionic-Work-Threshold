@@ -1,0 +1,26 @@
+# The interaction threshold for fermionic work
+
+How many interactions are needed before the battery yields any positive mean work?
+
+Gaussian rotations preserve the degree of a Majorana monomial. A quartic rotation can
+reduce it by two. Parallel rotations can replace triples of indices simultaneously.
+Running the process down to degree two converts hidden correlations into an ordinary
+occupation imbalance.
+
+Work is the net decrease of mean occupation energy with unit gaps. The model permits
+all-to-all controls. Extra working and spectator modes in the construction count toward
+the battery size.
+
+- [Overview and result](README.md)
+- [Assumptions and example](science/README.md)
+- [Exact activation by reducing correlation degree](science/activation.md)
+- [A full-rank battery and a parity-preserving discharge](science/battery.md)
+- [Sparse wiring and continuous interaction strength](science/cost.md)
+- [Thirty questions, dependencies and background reading](learning/README.md)
+- [Prior work and comparisons](references/README.md)
+- [Bibliographic entries](references/bibliography.bib)
+- [Reproduction and numerical tolerances](verification/README.md)
+- [Executable checks](verification/check.py)
+
+Simulate interacting Majoranas, a conditional parity-preserving flip and reversible
+binary arithmetic.
